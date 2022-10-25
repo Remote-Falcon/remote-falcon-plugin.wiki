@@ -1,3 +1,6 @@
+* ### [6.3.6 - Released 10/25/2022](https://github.com/whitesoup12/remote-falcon-plugin/pull/61)
+  * Added a new parameter to allow adjusting the extra wait time. The extra time may have been a culprit in the crashes, so recommended this be kept at zero, but allowing it to be changed.
+  * Checks to ensure the request fetch time stays between 1 and 5 (defaulting to 3) and additional wait time is below 5.
 * ### [6.3.5 - Released 10/25/2022](https://github.com/whitesoup12/remote-falcon-plugin/pull/60)
   * Added the ability to choose which version of the script is used. The plugin version remains the same, but the underlying script used to retrieve and queue requests is downgraded/upgraded to the specified version. This has been added as a way to choose a version in case something is not working on the latest. It is advised to use the latest, so only change if you know what you're in for!
 * ### [6.3.4 - Released 10/24/2022](https://github.com/whitesoup12/remote-falcon-plugin/pull/59)
